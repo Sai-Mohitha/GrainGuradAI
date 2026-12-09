@@ -1,0 +1,6 @@
+{
+  "name": "GrainGuard AI",
+  "description": "An Explainable Agentic AI Framework for Predictive Grain Spoilage Risk Assessment and Intelligent Storage Management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
